@@ -1,16 +1,44 @@
-## Hi there 👋
+# Hi there 👋, I'm Your Name
 
-<!--
-**mayanksaini16/mayanksaini16** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🌱 Aspiring Developer | Future College Student
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm at the beginning of my tech journey. I recently created my GitHub account and will soon start college. I'm excited to learn programming, build projects, and grow as a developer.
+
+## 🚀 About Me
+
+- 🎓 Future college student
+- 💻 Beginner programmer
+- 🌱 Currently learning coding basics
+- 📚 Interested in technology and software development
+- 🎯 Goal: Become a skilled software engineer
+
+## 🛠️ Currently Learning
+
+- HTML
+- CSS
+- JavaScript
+- Python
+- Git & GitHub
+
+## 📈 My Journey
+
+This GitHub profile is where I'll share my learning progress, projects, and achievements.
+
+> Every expert was once a beginner. This is where my journey begins.
+
+## 🌟 Future Goals
+
+- Build useful projects
+- Learn Data Structures & Algorithms
+- Contribute to Open Source
+- Explore AI and Web Development
+
+## 📫 Connect With Me
+
+- GitHub: https://github.com/yourusername
+
+---
+
+⭐ Thanks for visiting my profile!
